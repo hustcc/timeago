@@ -100,6 +100,7 @@ At the time we're speaking, [following locale](src/timeago/locales) are availabl
  - `is`
  - `it`
  - `ja`
+ - `ku_kmr`
  - `ko`
  - `lt`
  - `ml`
